@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+    <style>
+        /* Default styles already inline hain, bas responsive ke liye yeh add kiya hai */
+        @media (max-width: 768px) {
+            /* Header text smaller */
+            td[align="right"] {
+                font-size: 14px !important;
+                padding: 12px !important;
+            }
+
+            /* Background image height kam */
+            img[alt="img"] {
+                height: 40vh !important;
+            }
+
+            /* Payment table full width */
+            table[border="0"][cellspacing="0"][cellpadding="8"] {
+                width: 100% !important;
+                font-size: 15px !important;
+            }
+
+            /* Main heading on image smaller */
+            div[style*="position: absolute"] {
+                font-size: 24px !important;
+            }
+        }
+
+        @media (max-width: 480px) {
+            /* Container width */
+            table[width="80%"] {
+                width: 95% !important;
+            }
+
+            /* Reduce big button font */
+            span[style*="font-size: 30px"] {
+                font-size: 20px !important;
+                padding: 8px 14px !important;
+            }
+
+            /* Body font small */
+            td[colspan="2"] {
+                font-size: 15px !important;
+            }
+
+            /* Footer columns */
+            td[valign="top"] {
+                display: block;
+                width: 100% !important;
+                border-right: none !important;
+                border-bottom: 1px solid rgba(238, 3, 3, 0.2);
+            }
+        }
+    </style>
+</head>
+
+<body style="margin: 0; background-color: #f5f5f5;">
+    <table width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #f5f5f5;">
+        <tr>
+            <td align="center" style="padding-top: 30px;">
+
+                <table width="80%" border="0" cellspacing="0" cellpadding="0"
+                    style="background-color: #ffffff; border-radius: 0px; overflow: hidden;">
+
+                    <!-- Header  -->
+                    <tr style="background-color: red; color: white;">
+                        <td style="padding: 0px 12px;">
+                            <img src="prulogo.png" alt="Prudential HCL Logo" height="50" style="display: block;">
+                        </td>
+                        <td align="right" style="padding: 24px 24px 0px; font-size: 18px;">
+                            Prudential HCL Health Insurance
+                        </td>
+                    </tr>
+
+                    <!-- Body -->
+                    <tr>
+                        <td colspan="2" style="padding: 0; margin: 0;">
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                                <tr>
+                                    <td style="padding: 0; margin: 0; position: relative;">
+                                        <div style="position: relative; display: inline-block; width: 100%;">
+                                            <!-- Background Image -->
+                                            <img src="gurgaon body.jpg" alt="img"
+                                                style="width: 100%; height: 60vh; display: block;">
+
+
+                                            <div
+                                                style="position: absolute; top: 20px; left: 20px; color: black; font-size: 36px; font-weight: bold; font-family: Arial, sans-serif; text-shadow: 1px 1px 3px rgba(44, 30, 0, 0.686);">
+                                                Your Exam Date<br> Is <span style="color: red;">Confirmed!</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td colspan="2" style="font-size: 17px; padding: 32px; font-family: Arial, sans-serif;">
+                            Dear {agent_name}, <br><br>
+                            <span style="color: black; font-weight: 800;">Congratulations! </span>Your IRDAI
+                            certification exam has been successfully scheduled.
+                            To appear for the exam, please download your hall ticket from the official NSEIT portal
+                            using the link below:
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td colspan="2" align="center" style="padding: 20px 0;">
+                            <span
+                                style="display: inline-block; font-size: 30px; color: white; background-color: rgb(199, 12, 12); padding: 10px 20px; border-radius: 6px;">
+                                {NSEIT_PORTAL}
+                            </span>
+                            <span
+                                style="display: inline-block; font-size: 16px; font-weight: bold; margin-left: 12px; font-family: Arial, sans-serif;">
+                                (CTA will be download hall ticket)
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2"
+                            style="padding: 20px 32px; font-family: Arial, sans-serif; font-size: 17px; color: #333;">
+                            <p style="margin: 0 0 10px 0; font-weight: 600;">
+                                (You will need your URN and Date of Birth</strong> to access the hall ticket)
+                            </p>
+                            <p style="margin: 0 0 6px 0; font-weight: bold; color: red;">Please ensure you:</p>
+                            <ul style="margin: 0; padding-left: 20px;">
+                                <li>Download and print the hall ticket in advance</li>
+                                <li>Carry a valid photo ID on the day of the exam</li>
+                                <li>Reach the exam center at least 30 minutes before the scheduled time</li>
+                            </ul>
+                        </td>
+                    </tr>
+
+                    <!--Table -->
+                    <tr>
+                        <td colspan="2" align="center" style="padding: 20px;">
+                            <table border="0" cellspacing="0" cellpadding="8"
+                                style="border-collapse: collapse; width: 80%; border-radius: 1px; overflow: hidden; font-family: Arial, sans-serif; font-size: 17px; color: #333;">
+                                <tr>
+                                    <td
+                                        style="border: 1px solid red; background-color: rgba(211, 211, 211, 0.356); width: 30%;">
+                                        {Agent Name}</td>
+                                    <td style="border: 1px solid red;">Agent Name</td>
+                                </tr>
+                                <tr>
+                                    <td style="border: 1px solid red; background-color: rgba(211, 211, 211, 0.356); ">
+                                        {Payment Date}</td>
+                                    <td style="border: 1px solid red;">Payment Date</td>
+                                </tr>
+                                <tr>
+                                    <td style="border: 1px solid red; background-color: rgba(211, 211, 211, 0.356); ">
+                                        {Payment Mode}</td>
+                                    <td style="border: 1px solid red;">Payment Mode</td>
+                                </tr>
+                                <tr>
+                                    <td style="border: 1px solid red; background-color: rgba(211, 211, 211, 0.356); ">
+                                        {Payment Status}</td>
+                                    <td style="border: 1px solid red;">Payment Status</td>
+                                </tr>
+                                <tr>
+                                    <td style="border: 1px solid red; background-color: rgba(211, 211, 211, 0.356); ">
+                                        {Paid Amount}</td>
+                                    <td style="border: 1px solid red;">Paid Amount</td>
+                                </tr>
+                                <tr>
+                                    <td style="border: 1px solid red;  background-color: rgba(211, 211, 211, 0.356); ">
+                                        {Receipt ID}</td>
+                                    <td style="border: 1px solid red;">Receipt ID</td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2"
+                            style="padding: 20px 40px; font-family: Arial, sans-serif; font-size: 17px; color: black; text-align: center;">
+                            If you have any questions or need assistance, feel free to reach out to our support team.
+                        </td>
+                    </tr>
+
+                    <!-- footer section  -->
+                    <table width="80%" border="0" cellspacing="0" cellpadding="0"
+                        style="background-color: #f5f5f5;  font-family: Arial, sans-serif; font-size: 14px; color: #333;">
+                        <tr>
+                            <td colspan="2"
+                                style="padding: 10px 20px; background-color: #f5f5f5; border-top: 4px solid red; font-size: 12px; color: #555; line-height: 1.4;">
+                                <strong>Disclaimer:</strong> This communication is intended solely for the registered
+                                insurance advisor. The hall ticket download link provided is for official use only and
+                                must not be shared. Please ensure that all exam-related information is handled in
+                                accordance with the Insurance Regulatory and Development Authority of India (IRDAI)
+                                guidelines. Unauthorized use or distribution of this information may result in
+                                disqualification or regulatory action. If you have received this message in error,
+                                please notify the sender and delete it immediately.<br><br>
+                                Trade logos "Prudential" and "HCL" are owned by respective owners and are being used by
+                                us under User License Agreements
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <!-- Left Column -->
+                            <td valign="top"
+                                style="width: 50%; padding: 20px; background-color: #f5f5f5; border-right: 2px solid rgba(238, 3, 3, 0.438);">
+                                <div style="color: red; font-weight: bold; font-size: 16px; margin-bottom: 10px;">Need
+                                    Help?</div>
+                                <p style="margin: 6px 0;">
+                                    <img src="logo1.png" height="14px" alt="callus"> Call Us: 1800-123-4567 (Toll-free,
+                                    Mon-Sat: 9 AM - 6 PM)
+                                </p>
+                                <p style="margin: 6px 0;">
+                                    <img src="webs.png" height="14px" alt="website"> Website: <a
+                                        href="https://www.prudentialhealth.in"
+                                        style=" color: #333; text-decoration: none;">www.prudentialhealth.in</a>
+                                </p>
+                                <p style="margin: 6px 0; color:black;">
+                                    <img src="note.png" height="14px" alt="website"> Prudential HCL Health Insurance
+                                <p>
+                                    IRDAI Reg. No. XXX | CIN: XXXXXXXXXXXXXXXXXXXXXXXX |<br>
+                                    Product Name: {Product Name} | UIN: {ABCDEFGH123456789}<br>
+                                    © 2025 Prudential HCL Health Insurance. All rights reserved.
+                                </p>
+                                </p>
+                            </td>
+
+                            <!-- Right Column -->
+                            <td valign="top" style="width: 50%; padding: 20px; background-color: #f5f5f5;">
+                                <div style="color: red; font-weight: bold; font-size: 16px; margin-bottom: 10px;">
+                                    Stay Connected with Prudential Health<br>
+                                    <span style="font-weight: bold;">Follow us for tips, tools &amp; wellness
+                                        wins:</span>
+                                </div>
+                                <!-- Social Icons -->
+                                <p style="margin: 10px 0;">
+                                    <a href="#"><img src="facebook 24.png" alt="Facebook" width="32"
+                                            style="margin-right: 8px;"></a>
+                                    <a href="#"><img src="X 24.png" alt="X" width="32" style="margin-right: 8px;"></a>
+                                    <a href="#"><img src="instagram 24.png" alt="Instagram" width="32"
+                                            style="margin-right: 8px;"></a>
+                                    <a href="#"><img src="linkedin.png" alt="LinkedIn" width="32"
+                                            style="margin-right: 8px;"></a>
+                                    <a href="#"><img src="youtube.png" alt="YouTube" width="32"></a>
+                                </p>
+                                <p style="margin: 6px 0;">
+                                    <img src="loc.png" height="14px" alt="website"> Registered Office: Tablespace Oberoi
+                                    Commerz III, 48<sup>th</sup> Floor,
+                                    International Business Park, Oberoi Garden City, Off Western Express Highway,
+                                    Goregaon East, Mumbai, Maharashtra 400063
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                    <br><br><br>
+
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>
